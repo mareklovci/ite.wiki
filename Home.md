@@ -1,6 +1,6 @@
 # Documentation main page
 
-![Run program with CLI](/img/cli-run.png)
+![Run program with CLI](/images/cli-run.png)
 
 ## Authors
 
