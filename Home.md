@@ -1,5 +1,3 @@
-# Documentation main page
-
 ![Run program with CLI](https://github.com/mareklovci/ite/wiki/images/cli-run.png)
 
 ## Authors
