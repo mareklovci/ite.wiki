@@ -1,5 +1,3 @@
-# Zadání semetrální práce z předmětu KKY/ITE
-
 Semestrální práce bude na téma [Web scraping][1] a [fulltextové vyhledávání][2].
 Vaším úkolem bude:
 
