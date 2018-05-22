@@ -1,5 +1,3 @@
-# References
-
 1. Idea how to make [markdown documentation][1]
 2. How to make [changelog][2]
 3. File __init.py__ in a [pythonic way][3]
