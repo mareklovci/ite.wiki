@@ -1,6 +1,6 @@
 ![Run program with CLI](https://github.com/mareklovci/ite/wiki/images/cli-run.png)
 
-![Program diagram](https://github.com/mareklovci/ite/wiki/images/diagram.svg)
+![Program diagram](https://github.com/mareklovci/ite/wiki/images/diagram.svg?sanitize=true)
 
 ## Authors
 
